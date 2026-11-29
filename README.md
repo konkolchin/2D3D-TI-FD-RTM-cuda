@@ -169,3 +169,5 @@ __global__ void Poynting_Adcigs(int nnz,
     }
 }
 ```
+
+For questions, write to konkolchin@luxoft.com.
