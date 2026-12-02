@@ -38,6 +38,10 @@ HIP stays closer to the CPU reference than CUDA does. On the angle gathers the a
 
 A relative error of several thousand percent occurs on a gather sample whose CPU value is 0.00119. The absolute difference there is about 0.078. That sample is not the largest absolute difference.
 
+Upstream is [Rtoax/2D3D-TI-FD-RTM-cuda](https://github.com/Rtoax/2D3D-TI-FD-RTM-cuda), under the GPL.
+
+For questions, write to konkolchin@luxoft.com.
+
 # TI media Finite Different Modeling and Reverse Time Migration
 
 ## Aspect
